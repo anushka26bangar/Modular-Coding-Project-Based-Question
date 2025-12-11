@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Signup</title>
+  <script type="module">
+    import { navbar } from "./components/navbar.js";
+    import { footer } from "./components/footer.js";
+    import "./scripts/signup.js";
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("navbar").innerHTML = navbar();
+      document.getElementById("footer").innerHTML = footer();
+    });
+  </script>
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <h2>Create an Account</h2>
+
+  <form id="signupForm">
+    <input id="name" placeholder="Name" required /><br><br>
+    <input id="email" placeholder="Email" required /><br><br>
+    <input id="password" type="password" placeholder="Password" required /><br><br>
+    <button type="submit">Signup</button>
+  </form>
+
+  <div id="footer"></div>
+</body>
+</html>

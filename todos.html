@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Todos</title>
+
+  <script type="module">
+    import { navbar } from "./components/navbar.js";
+    import { footer } from "./components/footer.js";
+    import "./scripts/todos.js";
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("navbar").innerHTML = navbar();
+      document.getElementById("footer").innerHTML = footer();
+    });
+  </script>
+
+  <style>
+    .card {
+      border:1px solid #ddd;
+      padding: 1rem;
+      margin: 10px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="navbar"></div>
+
+  <h2>Your Daily Tasks</h2>
+
+  <div id="todo-container"></div>
+
+  <div id="footer"></div>
+</body>
+</html>
